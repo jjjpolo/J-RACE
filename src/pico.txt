@@ -1,0 +1,4 @@
+#include ./jrace_lua/general.lua
+#include ./jrace_lua/maincar.lua
+#include ./jrace_lua/traffic.lua
+#include ./jrace_lua/gas.lua
